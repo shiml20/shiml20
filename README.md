@@ -1,4 +1,4 @@
-### Hi, I'm Minglei · 史明磊 👋
+<!-- ### Hi, I'm Minglei · 史明磊 👋
 
 Ph.D. second-year @ **Tsinghua Automation** — lucky to be learning with **Jiwen Lu** & **Jie Zhou**.
 
@@ -14,4 +14,4 @@ Outside the lab I'm also tinkering on a **small AI startup** — building things
 
 [![Website](https://img.shields.io/badge/website-shiml20.github.io-5865F2?style=flat-square)](https://shiml20.github.io/) [![Blog · 熵减心流](https://img.shields.io/badge/blog-熵减心流-1a1a2e?style=flat-square&logo=rss&logoColor=white)](https://shiml20.github.io/myblog/) [![Profile views](https://komarev.com/ghpvc/?username=shiml20&label=views&color=0e75b6&style=flat-square)](https://github.com/shiml20)
 
-<sub><i lang="la">Superest ut AI constitutionem systematis mundani doceamus.</i></sub>
+<sub><i lang="la">Superest ut AI constitutionem systematis mundani doceamus.</i></sub> -->
